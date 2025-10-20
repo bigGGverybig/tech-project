@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Link Page ✨</title>
+  <style>
+    /* ====== Reset ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", "Noto Sans TC", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f9c5d1, #9795ef);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ====== Profile Section ====== */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 30px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,0.8);
+      box-shadow: 0 4px 20px rgba(255,255,255,0.2);
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile img:hover {
+      transform: scale(1.08);
+    }
+
+    .profile h1 {
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    .profile p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    /* ====== Links ====== */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+      max-width: 320px;
+      animation: slideUp 1s ease forwards;
+    }
+
+    .link-btn {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border-radius: 30px;
+      padding: 12px 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+    }
+
+    .link-btn:hover {
+      background: rgba(255,255,255,0.4);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    /* ====== Animation ====== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== Responsive Design ====== */
+    @media (max-width: 600px) {
+      body {
+        padding: 40px 15px;
+      }
+      .profile h1 {
+        font-size: 1.4rem;
+      }
+      .links {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="https://via.placeholder.com/120" alt="Your Photo">
+    <h1>Hi, I'm [你的名字]</h1>
+    <p>💄 美妝 | 👗 時尚 | 🌸 高三學生</p>
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/你的帳號" class="link-btn" target="_blank">💻 GitHub</a>
+    <a href="mailto:你的Email@example.com" class="link-btn">📧 Email</a>
+    <a href="https://linkedin.com/in/你的連結" class="link-btn" target="_blank">💼 LinkedIn</a>
+    <a href="https://www.instagram.com/你的IG帳號" class="link-btn" target="_blank">📸 Instagram</a>
+  </div>
+
+  <script>
+    // 小動畫效果：進入畫面時淡入
+    document.addEventListener("DOMContentLoaded", () => {
+      document.body.style.opacity = 0;
+      setTimeout(() => {
+        document.body.style.transition = "opacity 1.2s ease";
+        document.body.style.opacity = 1;
+      }, 100);
+    });
+  </script>
+</body>
+</html>
